@@ -1,7 +1,7 @@
 {
   "version": 2,
   "initialized": true,
-  "lastRunAt": "2026-12-16T01:55:23.295Z",
+  "lastRunAt": "2026-12-16T12:57:53.497Z",
   "seenForumPosts": {
     "31171534": {
       "topicId": "2403040",
@@ -122,6 +122,14 @@
       "contentHash": "46536549251dddb8",
       "skippedChatter": false,
       "seenAt": "2026-12-16T01:55:23.294Z"
+    },
+    "31347239": {
+      "topicId": "2452302",
+      "title": "WoW: Forever Additional Raid Adjustments - December 16",
+      "publishedAt": "2026-12-16T02:13:28.609Z",
+      "contentHash": "634ae92d5b0a4893",
+      "skippedChatter": false,
+      "seenAt": "2026-12-16T12:57:53.496Z"
     }
   }
 }
